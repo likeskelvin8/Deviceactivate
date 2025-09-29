@@ -12,5 +12,12 @@
         "password": "pass456",
         "expirydate": "15-06-2025",
         "Allowoffline": false
+    },
+    {
+        "device_id": "f77cb3d121fd4eed",
+        "username": "Rajni123",
+        "password": "Rajni123",
+        "expirydate": "15-12-2025",
+        "Allowoffline": false
     }
 ]
